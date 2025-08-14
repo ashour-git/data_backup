@@ -1,0 +1,8 @@
+{
+  "server": {
+    "host": "staging-dbpostgresql.postgres.database.azure.com",
+    "port": 5432,
+    "username": "levelup",
+    "password": "Pass12345"
+  }
+}
