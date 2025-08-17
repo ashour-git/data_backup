@@ -1,16 +1,14 @@
-#!/usr/bin/env python3
 """
 Interactive Table Backup Tool
 =============================
-
-User-friendly interface for backing up tables between databases.
+backing up tables between databases.
 Shows all available databases and tables for easy selection.
 
 Features:
 - Browse and select from available databases
 - Browse and select from available tables
 - Interactive backup process
-- Professional error handling and logging
+- error handling and logging
 """
 
 import psycopg2
